@@ -1,0 +1,11 @@
+# Draft contribution and assignment terms
+
+For negotiation by qualified counsel only. No signature or transfer is effected by this document.
+
+1. Identify [company legal name], [contributor and employer if applicable], project, statement of work, consideration, effective date, governing law and forum. Confirm capacity and required approvals.
+2. Attach schedules of identified existing deliverables, future commissioned scope, prior inventions and exclusions. Each contributor will disclose third-party and AI-assisted material, licenses, restrictions, conflicts and necessary consents before submission.
+3. Proposed clause for counsel to finalize — Contributor assigns to Company all transferable rights the contributor holds in scheduled original commissioned deliverables and qualifying project inventions, including applicable copyrights, patent application rights and rights to seek protection worldwide for their lawful terms. Where future assignment is ineffective, contributor agrees to execute specific transfers when rights arise. Exclude unrelated work and all legally protected employee inventions. Preserve inventor identification and required remuneration.
+4. Contributor retains listed background property. For approved embedded dependencies negotiate a sufficiently broad license to use, maintain, adapt, distribute and sublicense the product. External licenses govern third-party material. Require prior written approval for conflicting terms.
+5. Obtain moral-rights consents or waivers only where permitted. Require prompt confidential invention reports, accurate records and reasonable further assistance at company expense. Protect confidential material with exceptions for lawful reporting and independent knowledge.
+6. Require provenance and authority representations within the contributor's knowledge, security and privacy compliance, return of credentials and approved deletion at exit. Negotiate remedies, liability, termination and survival. Preserve mandatory statutory rights.
+7. Counsel should arrange dated signatures, separate assignments or recordings where necessary, contractor flow-downs, employer releases and evidence retention. Link executed schedules to commit IDs outside this repository.
